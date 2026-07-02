@@ -1,0 +1,1884 @@
+@font-face {
+    font-family: reckless;
+    src: url('./assets/twoLeavesWebPage/RecklessCondensedS-TRIAL-Book.woff');
+}
+
+
+@font-face {
+    font-family: robotoMono;
+  src: url('./assets/twoLeavesWebPage/RobotoMono-Regular.ttf');
+}
+
+@font-face {
+	font-family: figtree;
+  src: url('./assets/twoLeavesWebPage/figtree.woff2');
+}
+
+@font-face {
+    font-family: midnight;
+  src: url('./assets/twoLeavesWebPage/midnight-sans-rd-12-medium-trial.otf');
+}
+
+* {
+	margin: 0;
+  padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+header {
+  display: flex;
+    flex-direction: column;
+}
+
+header .heading {
+  display: flex;
+  justify-content: center;
+    align-items: center;
+    background-color: #2a2857;
+}
+
+.heading h4 {
+    padding: 0.5rem;
+	color: white;
+	font-family: robotoMono;
+    font-weight: 600;
+	font-size: clamp(0.8rem, 5vw, 1rem);
+    text-transform: uppercase;
+}
+
+nav {
+    margin: 1rem;
+    display: flex;
+	padding: 0.7rem 1.2rem;
+    align-items: center;
+  justify-content: space-between;
+    background-color: #fbf9ec;
+    border: 1px solid black;
+    border-radius: 1rem;
+}
+
+nav .leftPart {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1.5rem;
+  width: 45%;
+}
+
+nav .leftIcon i {
+  font-size: 2rem;
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+.leftPart a {
+  text-decoration: none;
+  color: black;
+	font-size: 1.4rem;
+    font-weight: 300;
+    font-family: reckless;
+  display: none;
+}
+
+.leftPart a i {
+    margin-left: 0.5rem;
+    border: 1px solid black;
+    border-radius: 50%;
+	background-color: #c0dbff;
+}
+
+.leftPart a .ri-star-fill {
+  border: none;
+    background-color: transparent;
+  color: orange;
+  padding: 0.1rem;
+}
+
+nav .centerLogo {
+    min-width: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.centerLogo img {
+    width: 100%;
+}
+
+nav .rightPart {
+    width: 45%;
+	display: flex;
+    align-items: center;
+  justify-content: end;
+    gap: 1.5rem;
+}
+
+.rightPart a {
+    font-size: 0.8rem;
+    text-decoration: none;
+    color: black;
+  font-weight: 300;
+    font-family: robotoMono;
+    display: none;
+}
+
+.shoppingIcon {
+    display: flex;
+    /* flexbox for layout */
+    align-items: center;
+    justify-content: center;
+}
+
+.rightPart svg {
+    width: 100%;
+}
+
+.shoppingIcon span {
+    border: 1px solid black;
+    border-radius: 50%;
+  background-color: orange;
+  text-align: center;
+    font-family: robotoMono;
+    font-size: 0.8rem;
+}
+
+main {
+    width: 100%;
+	min-height: 100vh;
+}
+
+main .secOne {
+    min-height: 80vh;
+    margin-top: -100px;
+    padding-top: 100px;
+    background-image: url('./assets/twoleaves.com/mainbg.webp');
+    background-size: cover;
+    background-position: center;
+  border-bottom: 1px solid black;
+}
+
+.secOne .textContent {
+    min-height: 70vh;
+    padding: 3rem 0.5rem;
+  display: flex;
+    /* flexbox for layout */
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    gap: 1rem;
+    text-align: center;
+}
+
+.textContent h1 {
+    font-family: reckless;
+    font-size: clamp(3rem, 4vw, 4rem);
+    font-weight: 500;
+    color: white;
+}
+
+.textContent p {
+    font-family: figtree;
+    font-weight: 300;
+    font-size: clamp(1.2rem, 1vw, 1rem);
+  color: white;
+}
+
+.textContent button {
+  width: 95%;
+	padding: 1rem;
+    font-weight: 400;
+    font-family: figtree;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 2rem;
+    background-color: #2a2857;
+    color: white;
+    cursor: pointer;
+}
+
+main .secTwo {
+    width: 100%;
+    min-height: 100vh;
+  align-items: center;
+    gap: 3rem;
+    border-bottom: 2px solid black;
+}
+
+.secTwo .text h1 {
+    font-family: reckless;
+    font-size: clamp(2rem, 5vw, 4.5rem);
+    font-weight: 100;
+    text-align: center;
+    padding: 5rem 3rem;
+}
+
+.secTwo .btn {
+    padding: 0rem 1rem;
+}
+
+.btn button {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    font-family: midnight;
+    font-weight: 600;
+    background-color: #d9aee8;
+    padding: 0rem 0.3rem;
+    border-radius: 0.5rem;
+  rotate: -4deg;
+}
+
+.secTwo .container {
+    padding: 1.5rem 0rem 1.5rem 1.5rem;
+    display: flex;
+    align-items: start;
+    justify-content: flex-start;
+    overflow: auto;
+}
+
+.container .cardInfo {
+    width: 90%;
+	display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 1rem;
+    flex-shrink: 0;
+}
+
+.cardInfo .cardTwo {
+    background-color: #fdd98b;
+}
+
+.cardInfo .cardThree {
+    background-color: #b2e8c3;
+}
+
+
+.cardInfo .card {
+	width: 85%;
+  height: 50vh;
+    background-color: #c2ee97;
+    padding: 0.8rem;
+    border-radius: 0.5rem;
+  border: 1px solid black;
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.cardInfo .card::-webkit-scrollbar {
+    overflow: auto;
+}
+
+
+.cardInfo .cardFour {
+    background-color: #c3e4f7;
+}
+
+.cardInfo .cardFive {
+    background-color: #c1e57a;
+}
+
+
+
+.card .topBtn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card .topBtn button {
+  width: fit-content;
+    padding: 0rem 0.5rem;
+    font-size: clamp(1.2rem, 5vw, 1.5rem);
+  font-family: midnight;
+    font-weight: 500;
+  border-radius: 0.3rem;
+	background-color: white;
+    text-transform: uppercase;
+}
+
+.topBtn p {
+  font-size: 1rem;
+    font-family: figtree;
+}
+
+
+.cardInfo .card .image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cardInfo .card img {
+    width: 80%;
+    object-fit: cover;
+    object-position: center;
+    transition: all ease-out 0.3s;
+    cursor: pointer;
+}
+
+
+.cardInfo .cardEight {
+	background-color: #cde3fe;
+}
+
+.cardInfo .cardNine {
+    background-color: #b1dff8;
+}
+
+
+
+.cardFour .image {
+	height: 85%;
+}
+
+.card .image:hover img {
+  scale: 1.1;
+}
+
+.card .btmBtn {
+    height: 5%;
+  width: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: end;
+}
+
+.card .btmBtn button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  justify-content: flex-end;
+    padding: 0.5rem 0.8rem;
+  border-radius: 0.7rem;
+    font-size: 1rem;
+  color: rgb(131, 122, 122);
+    background-color: white;
+    font-family: figtree;
+}
+
+.btmBtn button>i {
+    padding-bottom: 0.2rem;
+    font-size: 1.1rem;
+  color: black;
+}
+
+.cardInfo .textInfo {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  gap: 0.5rem;
+}
+
+.textInfo h1 {
+    font-family: reckless;
+    font-weight: 300;
+    font-size: 1.8rem;
+    padding: 0.7rem 0rem;
+}
+
+
+/* - */
+.textInfo span {
+    font-family: figtree;
+    font-size: 1rem;
+}
+
+.textInfo p {
+    width: 85%;
+    font-family: figtree;
+    font-size: 1rem;
+    opacity: 0.5;
+}
+
+.secTwo .exploreBtn {
+    width: 100%;
+	height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.exploreBtn button {
+    padding: 1rem 3rem;
+    font-family: figtree;
+	background-color: #2b2755;
+    color: white;
+    border: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+  border-radius: 2rem;
+    cursor: pointer;
+}
+
+
+.cardInfo .cardSix {
+    background-color: #fdcc9a;
+}
+
+.cardInfo .cardSeven {
+    background-color: #fdd2ba;
+}
+
+
+main .secThree   {
+    min-height: 100vh;
+    padding: 0rem 1rem;}
+
+.secThree .containerDiscover {
+  display: flex;
+    /* flexbox for layout */
+    flex-direction: column;
+  align-items: flex-start;
+    gap: 2rem;
+}
+
+.containerDiscover .discover {
+    padding-top: 5rem;
+    width: 100%;
+	min-height: 20vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.discover .discoverBtn {
+    font-size: clamp(2.7rem, 5vw, 3.5rem);
+  font-family: midnight;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: rgb(32, 28, 26);
+	background-color: #f57e3b;
+    width: fit-content;
+    border: 1px solid black;
+    padding: 0rem 0.3rem;
+    border-radius: 0.5rem;
+    rotate: -3deg;
+}
+
+.discover h1 {
+    padding: 1rem 0rem 3rem 0rem;
+    font-family: reckless;
+    font-weight: 100;
+    font-size: clamp(2rem, 5vw, 3.7rem);
+}
+
+.discover .inputText {
+    width: 90%;
+    padding: 1rem 0.5rem;
+    border: 1px solid black;
+  border-radius: 0.8rem;
+	text-align: center;
+  opacity: 0.5;
+  font-weight: 100;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.containerDiscover .exploreMore {
+    width: 100%;
+    min-height: 50vh;
+    display: flex;
+  flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+}
+
+.exploreBtn,
+span {
+    width: 100%;
+  font-size: 0.9rem;
+    font-family: figtree;
+}
+
+.exploreMoreBtn button {
+  width: fit-content;
+    margin: 0.3rem;
+  background-color: #dbeafe;
+    font-family: reckless;
+    text-transform: capitalize;
+    font-weight: 500;
+    padding: 0.5rem 1.5rem;
+  font-size: clamp(1.8rem, 5vw, 1rem);
+    color: black;
+    border: 1px solid black;
+    border-radius: 0.7rem;
+    cursor: pointer;
+}
+
+.exploreMoreBtn button:active {
+    background-color: #c5dcfa;
+}
+
+main .secFour {
+    width: 100%;
+    max-width: 100%;
+  min-height: 150vh;
+    background-image: url("assets/twoleaves.com/adam-vradenburg-_gu7E90QChU-unsplash_1_1.webp");
+  background-position: center;
+    background-size: cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.secFour .top {
+    padding-top: 13rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.top button {
+    background-color: #a5c8fa;
+	font-family: midnight;
+    font-weight: 600;
+    font-size: clamp(2.3rem, 4vw, 3rem);
+    letter-spacing: 2px;
+    padding: 0rem 0.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid black;
+    rotate: -2deg;
+}
+
+.top h1 {
+  width: 90%;
+  font-size: clamp(5rem, 10vw, 11rem);
+    font-family: midnight;
+  font-weight: 500;
+  text-align: center;
+	line-height: 5rem;
+}
+
+.secFour .center {
+    width: 80%;
+    display: flex;
+  align-items: center;
+    justify-content: center;
+}
+
+.center h3 {
+    width: 100%;
+    font-family: reckless;
+    font-size: clamp(2rem, 4vw, 3.7rem);
+    font-weight: 100;
+    text-align: center;
+}
+
+.secFour .bottomIcon {
+    width: 90%;
+  min-height: 30vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.bottomIcon .allIcon {
+	display: flex;
+  align-items: center;
+    justify-content: center;
+}
+
+.allIcon .icon {
+    display: flex;
+  flex-direction: column;
+    align-items: center;
+	justify-content: center;
+  gap: 0.5rem;
+}
+
+.icon .image {
+  display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon img {
+  width: 70%;
+    cursor: pointer;
+}
+
+.icon p {
+	width: 100%;
+    padding-top: 0.5rem;
+    text-align: center;
+    font-family: robotoMono;
+    font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.secFour .bottomBtn {
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    /* flexbox for layout */
+    align-items: center;
+    justify-content: center;
+}
+
+.bottomBtn button {
+    width: 90%;
+    padding: 1rem;
+    border: none;
+    border-radius: 1.5rem;
+  font-size: 1rem;
+    cursor: pointer;
+}
+
+main .secFive {
+	min-height: 100vh;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    overflow: hidden;
+  flex-shrink: 0;
+    gap: 2rem;
+}
+
+.secFive .topHeading button {
+    padding: 0rem 0.2rem;
+    background-color: #73bc25;
+    border: 1px solid black;
+    border-radius: 0.5rem;
+	font-size: clamp(2rem, 5vw, 3.5rem);
+    font-family: midnight;
+  font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    rotate: -3deg;
+}
+
+.secFive .topHeading h2 {
+  width: 100%;
+  height: 10vh;
+  font-family: reckless;
+  font-size: clamp(2rem, 4vw, 3.7rem);
+    font-weight: 100;
+    padding: 1rem 0rem;
+}
+
+.secFive .cardContainer {
+    width: 100%;
+  display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+  gap: 1rem;
+  overflow-x: auto;
+}
+
+.cardContainer .card {
+    padding: 1rem;
+	width: 70%;
+    height: 45vh;
+  display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+  border: 1px solid black;
+    border-radius: 1rem;
+}
+
+.cardOne {
+    background-color: #f2b08d;
+}
+
+.cardOne .box {
+    background-color: #e66f49;
+}
+
+.cardTwo {
+    background-color: #addf7c;
+}
+
+.cardTwo .box {
+    background-color: #76bc3a;
+}
+
+.cardThree {
+  background-color: #fdd36f;
+}
+
+.cardThree .box {
+	background-color: #fcb62e;
+}
+
+.cardFour {
+  background-color: #afe67d;
+}
+
+.cardFour .box {
+    background-color: #8dc051;
+}
+
+.cardFive {
+    background-color: #d8c2e0;
+}
+
+.cardFive .box {
+  background-color: #c690d8;
+}
+
+.card .topText {
+    width: 100%;
+  height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.topText h4 {
+    width: 100%;
+    max-width: 100%;
+    font-size: clamp(1rem, 2vw, 1.6rem);
+    font-weight: 100;
+    font-family: reckless;
+    padding: 0.5rem;
+    text-align: center;
+}
+
+.topText span {
+    opacity: 0.6;
+	font-family: figtree;
+}
+
+.card .box {
+    width: 100%;
+  height: 25%;
+    padding: 0.2rem;
+    border: 1px solid black;
+    display: flex;
+  align-items: center;
+    justify-content: center;
+    border-radius: 0.7rem;
+}
+
+.box .productImg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box img {
+  width: 60px;
+    padding: 0.3rem;
+}
+
+.box .productDetail {
+    width: 90%;
+    height: 100%;
+    border-left: 1px solid black;
+    display: flex;
+  align-items: center;
+    justify-content: center;
+}
+
+.productDetail p {
+	width: 50%;
+    font-family: robotoMono;
+  text-transform: uppercase;
+    font-weight: 100;
+  color: white;
+    font-size: clamp(0.5rem, 1vw, 0.8rem);
+    padding: 0.5rem;
+}
+
+.productDetail button {
+    padding: 1rem 1.2rem;
+    border-radius: 2.1rem;
+    font-size: clamp(0.7rem, 1vw, 1rem);
+  opacity: 0.8;
+    border: 1px solid black;
+    background-color: white;
+    cursor: pointer;
+}
+
+main .secSix {
+    width: 100%;
+    min-height: 200vh;
+}
+
+.secSix .topBanner {
+  display: flex;
+    flex-direction: column;
+  align-items: center;
+    justify-content: center;
+    background-color: #2a2857;
+}
+
+.secSix .bannerOne {
+    width: 100%;
+    min-height: 40vh;
+}
+
+.secSix .bannerOne img {
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.secSix .bannerTwo {
+    width: 100%;
+    max-width: 100%;
+    min-height: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  justify-content: space-around;
+    color: white;
+    padding: 2rem 0rem;
+}
+
+.bannerTwo h1 {
+    width: 90%;
+    font-size: clamp(3.2rem, 5vw, 5rem);
+  font-weight: 500;
+    font-family: reckless;
+  text-align: center;
+  padding-bottom: 1rem;
+}
+
+.bannerTwo p {
+    width: 90%;
+    color: white;
+  font-weight: 100;
+    font-size: 1.3rem;
+    font-family: figtree;
+    text-align: center;
+    padding-bottom: 2rem;
+}
+
+.bannerTwo button {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 2rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.secSix .bannerThree {
+    width: 100%;
+    max-width: 100%;
+    min-height: 120vh;
+    padding: 2rem 0rem;
+    background-color: #9d6530;
+    display: flex;
+  flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    position: relative;
+}
+
+.bannerThree .bannerThreeTop {
+  width: 90%;
+  height: 35vh;
+	display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  padding: 2rem;
+    text-align: center;
+}
+
+.bannerThreeTop span {
+	width: fit-content;
+    background-color: #fdcc9a;
+    border: 1px solid black;
+	border-radius: 0.5rem;
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    font-family: midnight;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    rotate: -3deg;
+}
+
+.bannerThreeTop h1 {
+    color: white;
+  font-family: midnight;
+    font-weight: 500;
+	font-size: clamp(4rem, 5vw, 4.5rem);
+    line-height: 3.5rem;
+}
+
+.bannerThreeTop p {
+    color: white;
+    font-family: figtree;
+  font-weight: 500;
+    font-size: clamp(0.9rem, 2vw, 1.5rem);
+}
+
+.bannerThree .cardBox {
+    width: 90%;
+    min-height: 90vh;
+    border: 1px solid black;
+    border-radius: 1rem;
+    background-color: #fdcc9a;
+    display: flex;
+  flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    text-align: center;
+}
+
+.cardBox .image {
+    width: 100%;
+    min-height: 30vh;
+    display: flex;
+    align-items: flex-start;
+	justify-content: flex-start;
+    position: relative;
+}
+
+.cardBox .image img {
+    display: initial;
+  position: absolute;
+    top: 20%;
+    transform: translateX(-25%);
+    width: 115%;
+    object-fit: contain;
+}
+
+.cardBox .image .fullScreen {
+  display: none;
+}
+
+.cardBox .textArea {
+    width: 90%;
+    height: 50vh;
+    display: flex;
+	flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.textArea span {
+    width: fit-content;
+    padding: 0rem 0.2rem;
+    background-color: #eda05b;
+    border: 1px solid black;
+    border-radius: 0.5rem;
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    font-family: midnight;
+    font-weight: 600;
+    rotate: -3deg;
+}
+
+.textArea h1 {
+    width: 100%;
+    font-size: 3rem;
+    font-weight: 500;
+    font-family: reckless;
+    text-align: center;
+}
+
+.textArea p {
+	width: 90%;
+  color: black;
+    font-weight: 100;
+    font-size: 1.1rem;
+    font-family: figtree;
+    text-align: center;
+    opacity: 0.8;
+    padding-bottom: 1rem;
+}
+
+.textArea button {
+    width: 60%;
+  padding: 1rem;
+    border: 1px solid black;
+    border-radius: 2rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+main .secSeven {
+	width: 100%;
+    min-height: 100vh;
+  padding: 3rem 0rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.secSeven .topSec {
+    width: 90%;
+    height: 35vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  justify-content: space-evenly;
+}
+
+.topSec .spnaBtn {
+    rotate: -3deg;
+}
+
+.topSec span {
+    width: fit-content;
+    padding: 0rem 0.2rem;
+  background-color: #fcb62e;
+    border: 1px solid black;
+    border-radius: 0.5rem;
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+    font-family: midnight;
+    font-weight: 600;
+}
+
+.topSec h1 {
+    width: 100%;
+    font-size: clamp(1.8rem, 4vw, 3.5rem);
+	font-weight: 500;
+    font-family: reckless;
+    line-height: 2.3rem;
+}
+
+.secSeven .journalContainer {
+    width: 100%;
+    max-width: 100%;
+    height: 50vh;
+    display: flex;
+    align-items: flex-start;
+	justify-content: flex-start;
+  overflow: auto;
+    padding-top: 2rem;
+}
+
+.journalContainer .cards {
+    margin-left: 1rem;
+    width: 70%;
+  height: 90%;
+  display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+  position: relative;
+  margin-bottom: 1rem;
+    justify-content: flex-start;
+    flex-shrink: 0;
+}
+
+.cards .cardTop {
+	width: 100%;
+    height: 80%;
+    border: 1px solid black;
+	border-bottom: none;
+  border-radius: 1rem 1rem 0rem 0rem;
+    background-color: #2b2755;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.cards button {
+    position: absolute;
+  top: 1rem;
+    left: 1rem;
+    width: fit-content;
+    font-family: figtree;
+    background-color: white;
+  border: 1px solid black;
+    border-radius: 0.3rem;
+    font-weight: 900;
+    padding: 0.2rem 0.4rem;
+    font-size: 1.1rem;
+}
+
+.cards .image {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+  background-position: center;
+    transition: all ease 0.3s;
+}
+
+.cards .image:hover {
+    scale: 1.2;
+}
+
+.cOne .image {
+    background-image: url("assets/twoleaves.com/enjoy_9b280eb3-acdd-47d2-ba91-0d2f259d3d66.svg");
+  border-radius: 90%;
+}
+
+
+.cFour .image {
+    background-image: url("assets/twoleaves.com/chef_s_matcha_mix_9ae88222-5d88-415f-a90d-4cd0e47af7d8.svg");
+}
+
+
+
+.cFive .image {
+    background-image: url("assets/twoleaves.com/ceremonial-matcha-tea-organic_5cd06e48-0fae-43a5-aee4-7d523da377a7.svg");
+}
+
+.cSix .image {
+    background-image: url("assets/twoleaves.com/easy_to_prepare_cold_d444ce3d-bb29-4de5-83ae-4aef3582392b.svg");
+}
+
+.cSeven .image {
+    background-image: url("assets/twoleaves.com/easy_to_prepare_cold_d2bb63c1-ef3c-4bd5-ac42-ecce65535274.svg");
+}
+
+
+.cards .cardBottom {
+  width: 100%;
+	height: 20%;
+    border: 1px solid black;
+    border-radius: 0rem 0rem 1rem 1rem;
+  background-color: #c2dafd;
+}
+
+.cardBottom p {
+    padding: 1rem;
+    font-family: figtree;
+    text-transform: uppercase;
+    font-size: 1rem;
+}
+
+.secSeven .expoBtn {
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5rem 0rem;
+}
+
+.expoBtn button {
+    width: 70%;
+    padding: 1rem;
+  border-radius: 2.5rem;
+    background-color: #2b2755;
+    color: white;
+    font-size: 1rem;
+    font-family: figtree;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.expoBtn button:hover {
+    background:    transparent;
+  color: black;
+}
+
+main .secEight {
+    width: 100%;
+	min-height: 100vh;
+    background-color: #ee6624;
+}
+
+.secEight .partOne .bgImage {
+    width: 100%;
+    min-height: 55vh;
+  background-image: url("assets/twoleaves.com/1440.webp");
+	background-size: cover;
+    background-position: 90%;
+}
+
+.secEight .partTwo {
+    width: 100%;
+    max-width: 100%;
+  height: 45vh;
+    display: flex;
+    flex-direction: column;
+	align-items: center;
+    justify-content: space-evenly;
+}
+
+.partTwo h1 {
+    text-align: center;
+    color: white;
+    font-family: reckless;
+    font-weight: 100;
+    font-size: clamp(3rem, 5vw, 4rem);
+}
+
+.partTwo .aboutBtn {
+    width: 80%;
+    text-align: center;
+}
+
+.cTwo .image {
+    background-image: url("assets/twoleaves.com/Two_Leaves_May_25_Shoot-36_16x9_6008ffcb-7380-43d9-b1f6-b1f542f934b0.jpg");
+}
+
+.cThree .image {
+    background-image: url("assets/twoleaves.com/Two_Leaves_May_25_Shoot-24_SQ.jpg");
+}
+  
+
+
+
+.aboutBtn button {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 2rem;
+    border: 1px solid black;
+    background-color: white;
+  font-size: 1rem;
+    color: rgb(63, 63, 63);
+    cursor: pointer;
+}
+
+footer {
+	width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    padding: 3rem 0rem;
+    display: flex;
+	flex-direction: column;
+    align-items: center;
+	justify-content: space-evenly;
+	gap: 2rem;
+    background-color: #c2dafd;
+}
+
+footer .mediaSec {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+footer .email {
+  width: 100%;
+}
+
+.email input {
+    width: 90%;
+    padding: 1rem;
+  border: 1px solid black;
+    border-radius: 0.7rem;
+    font-size: 1rem;
+    background-color: white;
+    cursor: pointer;
+}
+
+footer .socialMedia {
+    width: 90%;
+    display: flex;
+  align-items: flex-start;
+    justify-content: flex-start;
+    gap: 1.5rem;
+}
+
+.cEight .image {
+    background-image: url("assets/twoleaves.com/easy_to_prepare_cold_d2bb63c1-ef3c-4bd5-ac42-ecce65535274.svg");
+}
+
+.cNine .image {
+    background-image: url("assets/twoleaves.com/mountain-high-chai-naked-tea-pour_bc4facfe-d769-467b-9d98-1ca8bc3c10a5.svg");
+}
+
+.cTen .image {
+    background-image: url("assets/twoleaves.com/serving_powder_898afede-05d0-4bcf-bfa7-bfdb89c4c08d.svg");
+}
+
+
+.socialMedia img {
+    width: 30px;
+    border: 1px solid black;
+    padding: 0.5rem;
+    border-radius: 100%;
+    background-color: transparent;
+	cursor: pointer;
+}
+
+footer .footBox {
+	width: 90%;
+    min-height: 50vh;
+    border-radius: 1rem;
+	border: 1px solid black;
+	background-color: #2a2857;
+	display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footBox .listText {
+    width: 80%;
+    display: flex;
+  align-items: center;
+    justify-content: space-between;
+  padding: 1rem;
+    border-bottom: 1px solid rgb(98, 97, 97);
+}
+
+.listText h2 {
+    font-family: reckless;
+    font-size: 1.8rem;
+    font-weight: 100;
+    color: white;
+    cursor: pointer;
+}
+
+.listText i {
+    padding: 0.2rem;
+    border: 1px solid black;
+    border-radius: 100%;
+    font-size: 1.2rem;
+    background-color: #c2dafd;
+    cursor: pointer;
+}
+
+footer .footerContainer {
+    display: none;
+}
+
+footer .bottomImg {
+    width: 100%;
+    min-height: 40vh;
+    background-image: url("assets/twoleaves.com/footer-extended_1.png");
+    background-size: cover;
+  background-position: center;
+}
+
+footer .logo {
+  display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo img {
+    width: 200px;
+}
+
+.copyright span {
+    color: gray;
+}
+
+@media (min-width: 768px) {
+    .secTwo .container {
+        padding: 1rem 2rem;
+        gap: 1rem;
+    }
+
+    .container .cardInfo {
+        width: 40%;
+      min-height: 10vh;
+  }
+
+    .cardInfo .card {
+      width: 90%;
+      min-height: 45vh;
+        gap: 1rem;
+    }
+
+    .secFour .top {
+        min-height: 100vh;
+        padding: 2rem;
+	}
+
+  .secFour .center {
+        min-height: 80vh;
+      width: 70%;
+        display: block;
+  }
+
+    .icon {
+        width: 20%;
+  }
+
+    .icon img {
+        width: 60%;
+    }
+
+    .bottomBtn button {
+      width: 30%;
+    }
+
+    .journalContainer {
+      min-height: 60vh;
+    }
+
+    .journalContainer .cards {
+      width: 35%;
+    }
+
+  .expoBtn button {
+        width: 35%;
+    }
+
+	.partTwo .aboutBtn {
+        width: 50%;
+    }
+
+    .mediaSec .email {
+        width: 100%;
+  }
+}
+
+@media (min-width: 1024px) {
+  nav {
+      padding: 0.5rem 1.2rem;
+  }
+
+    nav .leftIcon i {
+        display: none;
+    }
+
+	.leftPart a {
+      display: block;
+    }
+
+    .centerLogo img {
+        width: 65%;
+    }
+
+    .rightPart a {
+        display: block;
+    }
+
+    .secOne {
+      margin-top: -100px;
+      padding-top: 100px;
+  }
+
+    main .secOne {
+        min-height: 80vh;
+        width: 100%;
+        background-image: url('./assets/twoleaves.com/mainbg.webp');
+        background-size: cover;
+      background-position: center;
+    }
+
+    .secOne .textContent {
+        min-height: 75vh;
+        width: 90%;
+        display: flex;
+      align-items: flex-start;
+        justify-content: flex-end;
+      gap: 1rem;
+        text-align: left;
+        padding: 0rem 3rem;
+	}
+
+  .textContent h1 {
+        width: 28%;
+        font-size: clamp(4rem, 5vw, 5rem);
+    }
+
+    .textContent p {
+        width: 35%;
+        font-size: clamp(1rem, 2vw, 1.2rem);
+  }
+
+    .textContent button {
+      width: fit-content;
+        padding: 0.8rem 2.8rem;
+    }
+
+    .secTwo {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      align-items: center;
+	    justify-content: center;
+    }
+
+    .secTwo .text {
+        width: 100%;
+    max-width: 100%;
+	    display: flex;
+      flex-direction: column;
+      align-items: center;
+	    justify-content: center;
+    }
+
+    .secTwo .text h1 {
+      width: 50%;
+    }
+
+    .secTwo .text button {
+        rotate: -3deg;
+    }
+
+    .secTwo .container {
+        padding: 0rem 2rem;
+        gap: 1rem;
+    }
+
+    .container .cardInfo {
+      width: 22%;
+	    min-height: 10vh;
+	}
+
+    .cardInfo .card {
+        width: 90%;
+        min-height: 45vh;
+      gap: 1rem;
+    }
+
+    .cardInfo .card .image {
+        display: flex;
+    /* flexbox for layout */
+        align-items: center;
+      justify-content: center;
+    }
+
+    .cardInfo .card img {
+        width: 80%;
+    }
+
+	.secThree .containerDiscover {
+	    padding-top: 2rem;
+        align-items: center;
+        gap: 8rem;
+    }
+
+    .discover .inputText {
+        width: 30%;
+      padding: 1.2rem 5rem;
+    }
+
+  .containerDiscover .discover,
+  .containerDiscover .exploreMore {
+        width: 50%;
+    }
+
+    .exploreMoreBtn {
+        width: 100%;
+    max-width: 100%;
+	}
+
+  .secFour .top {
+      min-height: 100vh;
+        padding: 2rem;
+    }
+
+    .top h1 {
+      line-height: 10rem;
+      font-weight: 500;
+        letter-spacing: 2px;
+        text-align: center;
+  }
+
+    .secFour .center {
+	    min-height: 80vh;
+        width: 70%;
+        display: block;
+    }
+
+  .icon {
+      width: 20%;
+    }
+
+  .icon img {
+        width: 60%;
+    }
+
+    .icon p {
+	    width: 100%;
+    }
+
+    .bottomBtn button {
+        width: fit-content;
+        padding: 1rem 3.7rem;
+        font-size: 1rem;
+        border-radius: 2rem;
+    }
+
+    .secFive .topHeading {
+        width: 70%;
+    }
+
+    .secFive .cardContainer {
+        width: 100%;
+  }
+
+    .cardContainer .card {
+      width: 100%;
+    max-width: 100%;
+        height: 50vh;
+    }
+
+    .secSix .topBanner {
+        flex-direction: row;
+        width: 100%;
+    max-width: 100%;
+        height: 90vh;
+    }
+
+    .secSix .bannerOne {
+        width: 100%;
+    max-width: 100%;
+        height: 90vh;
+    }
+
+    .secSix .bannerOne img {
+        width: 100%;
+        object-fit: cover;
+        object-position: center;
+        overflow: hidden;
+	}
+
+    .secSix .bannerTwo {
+      width: 100%;
+        align-items: flex-start;
+        padding-left: 1rem;
+      gap: 2rem;
+    }
+
+	.bannerTwo h1 {
+        text-align: left;
+    }
+
+    .bannerTwo p {
+        text-align: left;
+        width: 50%;
+    }
+
+	.bannerTwo .bannerTwoBtn {
+        width: 50%;
+        display: flex;
+        align-items: center;
+      justify-content: center;
+        padding: 5rem;
+    }
+
+	.bannerTwo button {
+      width: 40%;
+        text-align: center;
+    }
+
+    .bannerThree .bannerThreeTop {
+        justify-content: space-evenly;
+        gap: 0rem;
+  }
+
+    .bannerThree .cardBox {
+        width: 95vw;
+        height: 70vh;
+	    flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .cardBox .image .mob {
+      display: none;
+    }
+
+    .cardBox .image {
+        height: 100%;
+        width: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+    }
+
+    .cardBox .image img {
+        display: initial;
+        position: absolute;
+        top: -3%;
+        transform: translateX(-12%);
+        width: 105%;
+        object-fit: contain;
+    }
+
+    .cardBox .image .fullScreen {
+        display: block;
+        height: auto;
+    }
+
+	.cardBox .textArea {
+      width: 50%;
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
+      flex-direction: column;
+      gap: 1.2rem;
+      padding: 3rem 2rem;
+    }
+
+    .textArea h1 {
+      text-align: left;
+  }
+
+    .textArea p {
+      width: 50%;
+      text-align: left;
+  }
+
+  .textArea button {
+        width: fit-content;
+    }
+
+    .secSeven .topSec {
+        width: 100%;
+    max-width: 100%;
+        height: 35vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+  }
+
+    .topSec h1 {
+        width: 100%;
+        text-align: center;
+        line-height: normal;
+  }
+
+  .journalContainer {
+        min-height: 60vh;
+    }
+
+  .journalContainer .cards {
+      width: 20%;
+	}
+
+    .expoBtn button {
+        width: 15%;
+    }
+
+  main .secEight {
+        min-height: 80vh;
+        position: relative;
+	}
+
+    .secEight .partOne .bgImage {
+      min-height: 80vh;
+    }
+
+    .secEight .partTwo {
+      width: 25%;
+	    min-height: 90%;
+        border: 1px solid black;
+        border-radius: 1.5rem;
+        position: absolute;
+        top: 5%;
+      left: 3%;
+        background-color: #ee6624;
+        align-items: flex-start;
+        justify-content: space-between;
+    }
+
+    .partTwo h1 {
+        padding: 5rem 2rem;
+        text-align: left;
+    }
+
+    .partTwo .aboutBtn {
+        padding: 5rem 2rem;
+        width: 40%;
+  }
+
+    footer {
+	    padding-top: 7rem;
+    }
+
+    footer .footBox {
+        display: none;
+	}
+
+    footer .mediaSec {
+	    width: 50%;
+        display: flex;
+        flex-direction: row;
+      align-items: center;
+        justify-content: center;
+        gap: 3rem;
+      padding: 3rem 0rem;
+  }
+
+    .mediaSec .email {
+        width: 50%;
+    }
+
+  .mediaSec .socialMedia {
+        width: 40%;
+    }
+
+    .winFooter {
+        width: 95%;
+        min-height: 90vh;
+      border-radius: 1rem;
+        border: 1px solid black;
+        background-color: #2a2857;
+    }
+
+    .footerContainer {
+        width: 80%;
+        display: flex;
+    /* flexbox for layout */
+        flex-direction: column;
+      align-items: flex-start;
+    }
+
+    footer .footerContainer {
+	    display: grid;
+        grid-template-columns: repeat(5, 1fr);
+      gap: 2rem;
+      padding: 2rem;
+  }
+
+    .footerColumn h3 {
+      width: 100%;
+	    color: #fff;
+        font-family: reckless;
+      font-size: 1.3rem;
+        font-weight: 500;
+        padding-bottom: 1.7rem;
+    }
+
+    .footerColumn ul {
+        list-style: none;
+    }
+
+    .footerColumn ul li {
+	    padding-bottom: 0.5rem;
+    }
+
+    .footerColumn ul li a {
+        color: #a9a9c3;
+        text-decoration: none;
+	    font-size: 1rem;
+        transition: color 0.3s;
+        font-family: figtree;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+  .footerColumn ul li a:hover {
+        color: #ffffff;
+  }
+}
+
+
+.hide-desktop {
+    display: none;
+}
+.test-border {
+  border: 1px solid red;
+}
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
