@@ -166,8 +166,7 @@ main .secOne {
 .secOne .textContent {
     min-height: 70vh;
     padding: 3rem 0.5rem;
-  display: flex;
-    /* flexbox for layout */
+    display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: end;
@@ -1474,7 +1473,7 @@ footer .logo {
         justify-content: flex-end;
       gap: 1rem;
         text-align: left;
-        padding: 0rem 3rem;
+        padding: 2rem 3rem;
 	}
 
   .textContent h1 {
@@ -1694,7 +1693,7 @@ footer .logo {
     .cardBox .image img {
         display: initial;
         position: absolute;
-        top: -3%;
+        top: 20%;
         transform: translateX(-12%);
         width: 105%;
         object-fit: contain;
